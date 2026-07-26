@@ -30,7 +30,7 @@ export const sidebarItem: SidebarItem[] = [
   },
   {
     title: "Risk Simulation",
-    href: "/simulation",
+    href: "/risk-simulation",
     icon: ShieldCheck,
   },
   {
