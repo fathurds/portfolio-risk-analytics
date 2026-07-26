@@ -1,4 +1,3 @@
-import AppSelect from "@/components/common/AppSelect";
 import AssetAllocation from "@/features/portfolio-comparison/AssetAllocation";
 import MetricComparison from "@/features/portfolio-comparison/MetricComparison";
 import MetricsInfo from "@/features/portfolio-comparison/MetricsInfo";
