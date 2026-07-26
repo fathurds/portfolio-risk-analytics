@@ -1,10 +1,11 @@
 import AppSelect from "@/components/common/AppSelect";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Panel } from "@/components/ui/panel";
 
 function Parameters() {
   return (
-    <div className="bg-white rounded-2xl border p-6">
+    <Panel>
       <h2 className="font-semibold mb-4">Parameters</h2>
       <div className="space-y-4">
         <Input placeholder="Initial Investment" className="h-12" />
@@ -38,7 +39,7 @@ function Parameters() {
       <Button className="w-full">
         Run Simulation
       </Button>
-    </div>
+    </Panel>
   );
 }
 

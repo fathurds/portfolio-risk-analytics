@@ -1,5 +1,4 @@
 import { Panel } from "@/components/ui/panel";
-import React from "react";
 
 function PortfolioPerformance({ className }: { className?: string }) {
   return (

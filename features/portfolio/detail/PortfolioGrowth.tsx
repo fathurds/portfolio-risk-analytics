@@ -1,4 +1,5 @@
 import AppSelect from "@/components/common/AppSelect";
+import { Panel } from "@/components/ui/panel";
 
 const years = [
   {
@@ -17,7 +18,7 @@ const years = [
 
 function PortfolioGrowth() {
   return (
-    <div className="mt-8 bg-white rounded-2xl border p-6">
+    <Panel>
       <div className="flex justify-between">
         <h2 className="font-semibold text-xl">Portfolio Growth</h2>
         <AppSelect
@@ -30,7 +31,7 @@ function PortfolioGrowth() {
       <div className="mt-6 h-80 border-2 border-dashed rounded-xl flex items-center justify-center text-slate-400">
         RECHARTS LINE CHART
       </div>
-    </div>
+    </Panel>
   );
 }
 

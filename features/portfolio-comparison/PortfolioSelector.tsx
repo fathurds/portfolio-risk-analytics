@@ -1,8 +1,9 @@
 import AppSelect from "@/components/common/AppSelect";
+import { Panel } from "@/components/ui/panel";
 
 function PortfolioSelector({ title }: { title: string }) {
   return (
-    <div className="bg-white border rounded-2xl p-6">
+    <Panel>
       <label className="text-sm">{title}</label>
       <AppSelect
         options={[
@@ -16,7 +17,7 @@ function PortfolioSelector({ title }: { title: string }) {
           },
         ]}
       />
-    </div>
+    </Panel>
   );
 }
 

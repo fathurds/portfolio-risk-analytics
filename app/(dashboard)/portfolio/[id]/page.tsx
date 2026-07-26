@@ -15,7 +15,7 @@ function PortfolioDetailPage() {
       <PortfolioGrowth />
 
       <div className="grid lg:grid-cols-3 gap-6 mt-8">
-        <PortfolioHoldings />
+        <PortfolioHoldings className="lg:col-span-2" />
         <div className="space-y-6">
           <AssetAllocation />
           <RiskMetrics />

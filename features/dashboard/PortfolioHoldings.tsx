@@ -1,5 +1,4 @@
 import { Panel } from "@/components/ui/panel";
-import React from "react";
 
 function PortfolioHoldings({ className }: { className?: string }) {
   return (

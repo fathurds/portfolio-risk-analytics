@@ -1,3 +1,5 @@
+import { Panel } from "@/components/ui/panel";
+
 const data = [
   {
     name: "Apple",
@@ -29,9 +31,9 @@ const data = [
   },
 ];
 
-function PortfolioHoldings() {
+function PortfolioHoldings({ className }: { className?: string }) {
   return (
-    <div className="lg:col-span-2 bg-white rounded-2xl border p-6">
+    <Panel className={className}>
       <h2 className="font-semibold text-xl mb-4">Portfolio Holdings</h2>
       <table className="w-full">
         <thead>
@@ -55,7 +57,7 @@ function PortfolioHoldings() {
           ))}
         </tbody>
       </table>
-    </div>
+    </Panel>
   );
 }
 

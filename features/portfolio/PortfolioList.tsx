@@ -1,5 +1,6 @@
 import { buttonVariants } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
+import { Panel } from "@/components/ui/panel";
 import { cn } from "@/lib/utils";
 import Link from "next/link";
 
@@ -38,10 +39,7 @@ function PortfolioList() {
   return (
     <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-6 mt-8">
       {portfolios.map((portfolio) => (
-        <div
-          key={portfolio.id}
-          className="bg-white rounded-2xl border p-6 hover:shadow-lg transition"
-        >
+        <Panel key={portfolio.id} className="hover:shadow-lg transition">
           <div className="flex justify-between">
             <div>
               <h2 className="text-xl font-bold">{portfolio.title}</h2>
@@ -94,7 +92,7 @@ function PortfolioList() {
           >
             View Detail →
           </Link>
-        </div>
+        </Panel>
       ))}
 
       <div className="bg-white rounded-2xl border border-dashed border-indigo-300 p-6 flex flex-col items-center justify-center text-center">

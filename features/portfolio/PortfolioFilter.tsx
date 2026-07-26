@@ -1,5 +1,6 @@
 import AppSelect, { SelectOption } from "@/components/common/AppSelect";
 import { Input } from "@/components/ui/input";
+import { Panel } from "@/components/ui/panel";
 
 type RiskStatus = "low" | "moderate" | "high";
 
@@ -11,7 +12,7 @@ const riskOptions: SelectOption<RiskStatus>[] = [
 
 function PortfolioFilter() {
   return (
-    <div className="bg-white rounded-2xl border mt-8 p-5">
+    <Panel>
       <div className="grid grid-cols-12 gap-4">
         <Input placeholder="Search portfolio..." className="col-span-8" />
         <AppSelect options={riskOptions} triggerClassName="col-span-2" placeholder="Risk..." />
@@ -34,7 +35,7 @@ function PortfolioFilter() {
           ]}
         />
       </div>
-    </div>
+    </Panel>
   );
 }
 

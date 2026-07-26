@@ -1,3 +1,5 @@
+import { Panel } from "@/components/ui/panel";
+
 const metrics = [
   {
     label: "Risk Score",
@@ -23,7 +25,7 @@ const metrics = [
 
 function RiskMetrics() {
   return (
-    <div className="bg-white rounded-2xl border p-6">
+    <Panel>
       <h2 className="font-semibold">Risk Metrics</h2>
       <div className="mt-4 space-y-3">
         {metrics.map((metric) => (
@@ -33,7 +35,7 @@ function RiskMetrics() {
           </div>
         ))}
       </div>
-    </div>
+    </Panel>
   );
 }
 

@@ -1,6 +1,8 @@
+import { Panel } from "@/components/ui/panel";
+
 function MetricComparison() {
   return (
-    <div className="bg-white border rounded-2xl p-6 mt-8">
+    <Panel>
       <h2 className="font-semibold text-xl mb-4">Metric Comparison</h2>
       <table className="w-full">
         <thead>
@@ -32,7 +34,7 @@ function MetricComparison() {
           </tr>
         </tbody>
       </table>
-    </div>
+    </Panel>
   );
 }
 
