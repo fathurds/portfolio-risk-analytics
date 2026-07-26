@@ -35,14 +35,14 @@ export const sidebarItem: SidebarItem[] = [
   },
   {
     title: "Comparison",
-    href: "/comparison",
+    href: "/portfolio-comparison",
     icon: Scale,
   },
-  {
-    title: "Settings",
-    href: "/settings",
-    icon: Settings,
-  },
+  // {
+  //   title: "Settings",
+  //   href: "/settings",
+  //   icon: Settings,
+  // },
 ];
 
 function SidebarMenu() {
