@@ -5,7 +5,7 @@ function DashboardHeader() {
     <div className="flex flex-wrap justify-between gap-5 items-center">
       <div>
         <p className="text-slate-500">Good Morning 👋</p>
-        <h2 className="text-4xl font-bold mt-2">Portfolio Risk Analytics</h2>
+        <h1 className="text-4xl font-bold mt-2">Portfolio Risk Analytics</h1>
         <p className="text-slate-500 mt-3">
           Monitor investment performance and financial risk.
         </p>

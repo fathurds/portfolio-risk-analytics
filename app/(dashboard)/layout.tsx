@@ -1,3 +1,4 @@
+import SidebarMenu from "@/features/layout/sidebar-menu";
 import React from "react";
 
 function DashboardLayout({
@@ -15,23 +16,7 @@ function DashboardLayout({
           <p className="text-sm text-slate-400 mt-2">Analytics Platform</p>
         </div>
 
-        <nav className="flex-1 p-4 space-y-2">
-          <a className="block rounded-xl bg-indigo-600 px-4 py-3 font-medium">
-            Dashboard
-          </a>
-          <a className="block rounded-xl px-4 py-3 hover:bg-slate-800">
-            Portfolio
-          </a>
-          <a className="block rounded-xl px-4 py-3 hover:bg-slate-800">
-            Risk Simulation
-          </a>
-          <a className="block rounded-xl px-4 py-3 hover:bg-slate-800">
-            Comparison
-          </a>
-          <a className="block rounded-xl px-4 py-3 hover:bg-slate-800">
-            Settings
-          </a>
-        </nav>
+        <SidebarMenu />
 
         <div className="p-5 border-t border-slate-700">
           <div className="rounded-xl bg-slate-800 p-4">
