@@ -3,46 +3,16 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { Panel } from "@/components/ui/panel";
 import { cn } from "@/lib/utils";
 import Link from "next/link";
+import { Portfolio } from "./portfolio.types";
 
-interface Portfolio {
-  id: number;
-  title: string;
-  description: string;
-  current_value: string;
-  annual_return: string;
-  risk_status: string;
-  risk_score: number;
-}
-
-const portfolios: Portfolio[] = [
-  {
-    id: 1,
-    title: "Growth Portfolio",
-    description: "Technology Fokus",
-    current_value: "$452K",
-    annual_return: "+14%",
-    risk_status: "Moderate",
-    risk_score: 72,
-  },
-  {
-    id: 2,
-    title: "Dividend Portfolio",
-    description: "Income Strategy",
-    current_value: "$280K",
-    annual_return: "+9%",
-    risk_status: "Low",
-    risk_score: 41,
-  },
-];
-
-function PortfolioList() {
+function PortfolioList({ portfolios }: { portfolios: Portfolio[] }) {
   return (
     <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-6 mt-8">
       {portfolios.map((portfolio) => (
         <Panel key={portfolio.id} className="hover:shadow-lg transition">
           <div className="flex justify-between">
             <div>
-              <h2 className="text-xl font-bold">{portfolio.title}</h2>
+              <h2 className="text-xl font-bold">{portfolio.name}</h2>
               <p className="text-slate-500 text-sm">{portfolio.description}</p>
             </div>
             <Checkbox className="size-5" />
@@ -56,7 +26,8 @@ function PortfolioList() {
             <div>
               <p className="text-slate-500 text-sm">Return</p>
               <h3 className="font-bold text-green-600 text-2xl">
-                {portfolio.annual_return}
+                {portfolio.annual_return > 0 ? "+" : ""}
+                {portfolio.annual_return}%
               </h3>
             </div>
           </div>
@@ -65,17 +36,16 @@ function PortfolioList() {
             RECHARTS SPARKLINE
           </div>
 
-          <div className="flex justify-between mt-6 text-sm">
+          <div className="flex justify-between mt-6 text-sm mb-2">
             <span
               className={cn(
                 "px-3 py-1 rounded-full",
-                portfolio.risk_status === "moderate" &&
+                portfolio.risk_level === "Moderate" &&
                   "bg-yellow-100 text-yellow-700",
-                portfolio.risk_status === "low" &&
-                  "bg-green-100 text-green-700",
+                portfolio.risk_level === "Low" && "bg-green-100 text-green-700",
               )}
             >
-              {portfolio.risk_status}
+              {portfolio.risk_level}
             </span>
             <span>
               Risk Score: <b>{portfolio.risk_score}</b>

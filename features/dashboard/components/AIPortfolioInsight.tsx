@@ -4,7 +4,7 @@ import { Panel } from "@/components/ui/panel";
 function AIPortfolioInsight() {
   return (
     <Panel>
-      <h2 className="font-semibold text-lg">AI Portfolio Insight</h2>
+      <h2 className="font-semibold text-lg">Portfolio Analysis</h2>
 
       <div className="rounded-xl bg-indigo-50 border border-indigo-100 p-5 mt-5">
         <h3 className="font-semibold text-indigo-700">Recommendation</h3>

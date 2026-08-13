@@ -1,16 +1,19 @@
-import AIPortfolioInsight from "@/features/dashboard/AIPortfolioInsight";
-import AssetAllocation from "@/features/dashboard/AssetAllocation";
-import DashboardHeader from "@/features/dashboard/DashboardHeader";
-import MetricsInfo from "@/features/dashboard/MetricsInfo";
-import PortfolioHoldings from "@/features/dashboard/PortfolioHoldings";
-import PortfolioPerformance from "@/features/dashboard/PortfolioPerformance";
+import AIPortfolioInsight from "@/features/dashboard/components/AIPortfolioInsight";
+import AssetAllocation from "@/features/dashboard/components/AssetAllocation";
+import DashboardHeader from "@/features/dashboard/components/DashboardHeader";
+import MetricsInfo from "@/features/dashboard/components/MetricsInfo";
+import PortfolioHoldings from "@/features/dashboard/components/PortfolioHoldings";
+import PortfolioPerformance from "@/features/dashboard/components/PortfolioPerformance";
+import { getDashboard } from "@/services/server/dashboard.server";
 
-function DashboardPage() {
+async function DashboardPage() {
+  const dashboard = await getDashboard();
+
   return (
     <>
       <DashboardHeader />
 
-      <MetricsInfo />
+      <MetricsInfo summary={dashboard.summary} />
 
       <div className="grid lg:grid-cols-3 gap-5">
         <PortfolioPerformance className="lg:col-span-2" />

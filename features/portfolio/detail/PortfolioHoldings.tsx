@@ -1,4 +1,5 @@
 import { Panel } from "@/components/ui/panel";
+import { Holding } from "./portfolio-detail.types";
 
 const data = [
   {
@@ -31,7 +32,13 @@ const data = [
   },
 ];
 
-function PortfolioHoldings({ className }: { className?: string }) {
+function PortfolioHoldings({
+  className,
+  holdings,
+}: {
+  className?: string;
+  holdings: Holding[];
+}) {
   return (
     <Panel className={className}>
       <h2 className="font-semibold text-xl mb-4">Portfolio Holdings</h2>
@@ -46,13 +53,13 @@ function PortfolioHoldings({ className }: { className?: string }) {
           </tr>
         </thead>
         <tbody>
-          {data.map((asset, i) => (
+          {holdings.map((holding, i) => (
             <tr className="border-b" key={i}>
-              <td className="py-3">{asset.name}</td>
-              <td>{asset.allocation}%</td>
-              <td>{asset.value}</td>
-              <td className="text-green-600">{asset.return}%</td>
-              <td>{asset.risk_status}</td>
+              <td className="py-3">{holding.name}</td>
+              <td>{holding.allocation}%</td>
+              <td>{holding.current_price}</td>
+              <td className="text-green-600">{holding.annual_return}%</td>
+              <td>{holding.risk_score}</td>
             </tr>
           ))}
         </tbody>
